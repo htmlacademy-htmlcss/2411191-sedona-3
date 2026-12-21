@@ -46,7 +46,6 @@ body {
 img {
   max-width: 100%;
   height: auto;
-  display: block;
 }
 
 .visually-hidden {
@@ -402,7 +401,7 @@ img {
 }
 
 .form-sub__input::placeholder {
-  font-family: PT Sans;
+  font-family: "PT Sans", sans-serif;
   font-weight: 400;
   font-size: 18px;
   line-height: 24px;
@@ -1752,4 +1751,8 @@ button:disabled {
 .price__input {
   -moz-appearance: textfield;
   appearance: textfield;
+}
+
+.product__img {
+  display: block;
 }
