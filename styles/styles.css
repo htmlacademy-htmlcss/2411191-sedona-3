@@ -160,7 +160,7 @@ img {
 .hero {
   background-image: url(../images/decor-bg.svg), url(../images/bg-hero.jpg);
   background-repeat: no-repeat;
-  min-height: 486px;
+  min-height: 485px;
   background-position:
     left bottom,
     left top;
