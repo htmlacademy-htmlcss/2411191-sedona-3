@@ -796,7 +796,6 @@ img {
 .filter__form {
   margin-top: 39px;
   display: flex;
-  flex-wrap: wrap;
 }
 
 .form__wrapper:nth-child(3) {
@@ -1719,8 +1718,17 @@ button:disabled {
   opacity: 70%;
 }
 
+.logo-link:active {
+  opacity: 50%;
+}
+
 .nav__link:hover,
 .nav-user__link:hover {
+  opacity: 50%;
+}
+
+.nav__link:active,
+.nav-user__link:active {
   opacity: 30%;
 }
 

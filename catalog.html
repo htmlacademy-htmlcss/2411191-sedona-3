@@ -148,11 +148,14 @@
 
 
                             <div class="form__range range">
-                                <input class="range__input range__input--min" type="range" min="0" max="11540"
-                                    value="0">
+                                <span class="visually-hidden">Ползунок стоимости</span>
+                                <label class="visually-hidden" for="range-min">Минимальная цена</label>
+                                <input class="range__input range__input--min" id="range-min" type="range" min="0"
+                                    max="11540" value="0">
 
-                                <input class="range__input range__input--max" type="range" min="0" max="11540"
-                                    value="9000">
+                                <label class="visually-hidden" for="range-max">Максимальная цена</label>
+                                <input class="range__input range__input--max" id="range-max" type="range" min="0"
+                                    max="11540" value="9000">
                             </div>
 
                         </fieldset>
